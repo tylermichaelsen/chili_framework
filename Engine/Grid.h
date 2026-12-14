@@ -11,7 +11,7 @@ private:
 public:
 	Grid(Graphics& gfx, int in_width, int in_height, int in_cellSize);
 	Grid(Graphics& gfx);
-	void DrawCell(Location loc, Color c);
+	void DrawCell(Location loc, Color c) const;
 	int GetGridWidth() const;
 	int GetGridHeight() const;
 };

@@ -19,7 +19,7 @@ Grid::Grid(Graphics& gfx, int in_width, int in_height, int in_cellSize)
 	cellSize = in_cellSize;
 }
 
-void Grid::DrawCell(Location loc, Color c) 
+void Grid::DrawCell(Location loc, Color c) const
 {
 	gfx.DrawRectDim(loc.x * cellSize, loc.y * cellSize, cellSize, cellSize, c);
 }
