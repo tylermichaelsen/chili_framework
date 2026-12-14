@@ -5,7 +5,7 @@ Grid::Grid(Graphics& gfx)
 	:
 	gfx(gfx)
 {
-	cellSize = 16;
+	cellSize = 20;
 	width = Graphics::ScreenWidth / cellSize;
 	height = Graphics::ScreenHeight / cellSize;
 }
