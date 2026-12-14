@@ -24,6 +24,15 @@ void Grid::DrawCell(Location loc, Color c) const
 	gfx.DrawRectDim(loc.x * cellSize, loc.y * cellSize, cellSize, cellSize, c);
 }
 
+void Grid::Draw(Color c) const
+{
+	for (int x = 0; x < width; x++) {
+		for (int y = 0; y < height; y++) {
+			DrawCell({ x,y }, c);
+		}
+	}
+}
+
 int Grid::GetGridWidth() const
 {
 	return width;
