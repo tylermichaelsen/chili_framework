@@ -1,6 +1,7 @@
 #pragma once
 #include "Graphics.h"
 #include "Location.h"
+#include <assert.h>
 
 class Grid {
 private:
