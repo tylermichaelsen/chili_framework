@@ -4,11 +4,12 @@
 
 class Grid {
 private:
-	int cellSize = 16;
-	int width = 10;
-	int height = 10;
+	int cellSize;
+	int width;
+	int height;
 	Graphics& gfx;
 public:
+	Grid(Graphics& gfx, int in_width, int in_height, int in_cellSize);
 	Grid(Graphics& gfx);
 	void DrawCell(Location loc, Color c);
 	int GetGridWidth() const;
